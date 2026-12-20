@@ -21,6 +21,7 @@ dependencies = [
     "logfire>=4.0.0",
     "langsmith>=0.1.0",
     "slack-sdk>=3.33.0",
+    "aiohttp>=3.7.3,<4",  # needed by slack_sdk's AsyncWebClient; slack-sdk lists it only as an optional extra
     "httpx>=0.28.0",
     "python-json-logger>=2.0.7",
     "anyio>=4.6.0",
